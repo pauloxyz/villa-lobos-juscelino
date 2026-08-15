@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "DM Serif Display", Georgia, serif;
+  --font-display: "DM Serif Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-canvas: #F2EFE9;
+  --color-bone: #E8E4DB;
+  --color-sand: #DFDAD0;
+  --color-charcoal: #161616;
+  --color-graphite: #292824;
+  --color-graphite-light: #383631;
+  --color-champagne: #B39A72;
+  --color-champagne-light: #D4C3A3;
+  --color-champagne-dark: #8F7750;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F2EFE9;
+    color: #161616;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom Editorial Utilities */
+.tracking-ultra-wide {
+  letter-spacing: 0.25em;
+}
+
+.tracking-wide-caps {
+  letter-spacing: 0.18em;
+}
+
+/* Subtle architectural image hover transitions */
+.img-zoom {
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), filter 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.img-zoom:hover {
+  transform: scale(1.02);
+}
+
+/* Minimalist scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #161616;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #383631;
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B39A72;
+}
